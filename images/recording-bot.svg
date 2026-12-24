@@ -44,9 +44,9 @@
 <text x="218" y="417" class="btn">Original</text>
 <rect x="20" y="438" width="236" height="64" rx="12" fill="#fff"/>
 <text x="32" y="459" class="b">Recording progress</text>
-<text x="32" y="477">Total: 62 of 77 approved</text>
+<text x="32" y="477">Total: 77 of 77 approved</text>
 <rect x="32" y="486" width="212" height="6" rx="3" fill="#F3EBDD"/>
-<rect x="32" y="486" width="171" height="6" rx="3" fill="#1F7A3D"/>
+<rect x="32" y="486" width="212" height="6" rx="3" fill="#1F7A3D"/>
 <rect x="20" y="560" width="214" height="36" rx="18" fill="#fff"/>
 <text x="38" y="583" class="mu" font-size="11.5">Message</text>
 <circle cx="258" cy="578" r="18" fill="#0A4D8C"/>
