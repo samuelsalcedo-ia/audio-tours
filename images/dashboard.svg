@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="dash" viewBox="0 0 400 560" role="img" aria-labelledby="dash-t dash-d">
+<title id="dash-t">Layout of the metrics dashboard, with sample shapes and no real data</title>
+<desc id="dash-d">Three rows. At a glance: QR scans, tours started, tours finished, downloads that finish, web errors and hours since the last backup. Tourists: QR scans per day, the tour funnel and unanswered questions. Technical: API requests per hour.</desc>
+<style>
+#dash text{font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#F3EBDD}#dash .h{font-size:13px;font-weight:700;fill:#F3EBDD}#dash .r{font-size:11px;font-weight:700;fill:#D9CDB8}#dash .p{font-size:9.5px;fill:#D9CDB8}#dash .pn{fill:#1C1A17;stroke:#4A4440}
+</style>
+<rect x="0" y="0" width="400" height="560" rx="12" fill="#1C1A17"/>
+<text class="h" x="16" y="30">Dashboard · what is happening</text>
+<rect x="236" y="14" width="150" height="22" rx="11" fill="#4A4440"/>
+<text x="311" y="29" text-anchor="middle" font-size="9.5" fill="#F3EBDD">sample shapes · no real data</text>
+<text class="r" x="16" y="60">At a glance</text>
+<g class="pn"><rect x="16" y="68" width="120" height="62" rx="6"/><rect x="140" y="68" width="120" height="62" rx="6"/><rect x="264" y="68" width="120" height="62" rx="6"/><rect x="16" y="138" width="120" height="62" rx="6"/><rect x="140" y="138" width="120" height="62" rx="6"/><rect x="264" y="138" width="120" height="62" rx="6"/></g>
+<text class="p" x="24" y="84">QR scans</text>
+<text class="p" x="148" y="84">Tours started</text>
+<text class="p" x="272" y="84">Tours finished</text>
+<text class="p" x="24" y="154">Downloads that finish</text>
+<text class="p" x="148" y="154">Web errors</text>
+<text class="p" x="272" y="154">Hours since backup</text>
+<g fill="none" stroke-width="2" stroke-linejoin="round">
+<polyline stroke="#E8A87C" points="24,120 38,114 52,117 66,106 80,110 94,100 108,103 128,94"/>
+<polyline stroke="#D9CDB8" points="148,118 162,116 176,110 190,112 204,104 218,106 232,99 252,96"/>
+<polyline stroke="#D9CDB8" points="272,120 286,118 300,114 314,115 328,108 342,109 356,104 376,101"/>
+<polyline stroke="#E8A87C" points="24,172 38,171 52,172 66,170 80,171 94,170 108,170 128,169"/>
+<polyline stroke="#C8962E" points="148,188 162,188 176,184 190,188 204,188 218,186 232,188 252,188"/>
+<polyline stroke="#E8A87C" points="272,188 296,176 296,188 320,176 320,188 344,176 344,188 368,176 368,188 376,185"/>
+</g>
+<text class="r" x="16" y="226">Tourists</text>
+<rect class="pn" x="16" y="234" width="368" height="96" rx="6"/>
+<text class="p" x="24" y="250">QR scans per day</text>
+<path d="M24 318L48 312L72 314L96 300L120 304L144 290L168 296L192 282L216 288L240 276L264 280L288 268L312 274L336 262L360 266L376 258V322H24Z" fill="#E8A87C" opacity=".15"/>
+<polyline points="24,318 48,312 72,314 96,300 120,304 144,290 168,296 192,282 216,288 240,276 264,280 288,268 312,274 336,262 360,266 376,258" fill="none" stroke="#E8A87C" stroke-width="2" stroke-linejoin="round"/>
+<rect class="pn" x="16" y="338" width="180" height="112" rx="6"/>
+<text class="p" x="24" y="354">Tour funnel</text>
+<text class="p" x="24" y="373">Viewed</text>
+<text class="p" x="24" y="395">Downloaded</text>
+<text class="p" x="24" y="417">Started</text>
+<text class="p" x="24" y="439">Finished</text>
+<g fill="#D9CDB8"><rect x="84" y="364" width="100" height="12" rx="2"/><rect x="84" y="386" width="82" height="12" rx="2"/><rect x="84" y="408" width="64" height="12" rx="2"/><rect x="84" y="430" width="48" height="12" rx="2"/></g>
+<rect class="pn" x="204" y="338" width="180" height="112" rx="6"/>
+<text class="p" x="212" y="354">Unanswered questions</text>
+<g fill="#4A4440"><rect x="212" y="366" width="150" height="8" rx="4"/><rect x="212" y="386" width="120" height="8" rx="4"/><rect x="212" y="406" width="140" height="8" rx="4"/><rect x="212" y="426" width="100" height="8" rx="4"/></g>
+<text class="r" x="16" y="472">Technical</text>
+<rect class="pn" x="16" y="480" width="368" height="68" rx="6"/>
+<text class="p" x="24" y="496">API requests per hour</text>
+<g fill="#B4472C" opacity=".85">
+<rect x="26" y="530" width="7" height="10"/><rect x="36" y="526" width="7" height="14"/><rect x="46" y="532" width="7" height="8"/><rect x="56" y="522" width="7" height="18"/><rect x="66" y="528" width="7" height="12"/><rect x="76" y="518" width="7" height="22"/><rect x="86" y="524" width="7" height="16"/><rect x="96" y="530" width="7" height="10"/><rect x="106" y="516" width="7" height="24"/><rect x="116" y="526" width="7" height="14"/><rect x="126" y="520" width="7" height="20"/><rect x="136" y="532" width="7" height="8"/><rect x="146" y="514" width="7" height="26"/><rect x="156" y="524" width="7" height="16"/><rect x="166" y="528" width="7" height="12"/><rect x="176" y="518" width="7" height="22"/><rect x="186" y="530" width="7" height="10"/><rect x="196" y="512" width="7" height="28"/><rect x="206" y="522" width="7" height="18"/><rect x="216" y="526" width="7" height="14"/><rect x="226" y="516" width="7" height="24"/><rect x="236" y="530" width="7" height="10"/><rect x="246" y="520" width="7" height="20"/><rect x="256" y="526" width="7" height="14"/><rect x="266" y="514" width="7" height="26"/><rect x="276" y="524" width="7" height="16"/><rect x="286" y="530" width="7" height="10"/><rect x="296" y="518" width="7" height="22"/><rect x="306" y="526" width="7" height="14"/><rect x="316" y="522" width="7" height="18"/><rect x="326" y="532" width="7" height="8"/><rect x="336" y="516" width="7" height="24"/><rect x="346" y="526" width="7" height="14"/><rect x="356" y="520" width="7" height="20"/><rect x="366" y="528" width="7" height="12"/>
+</g>
+</svg>

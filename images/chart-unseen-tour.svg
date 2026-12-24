@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="cunseen" viewBox="0 0 360 234" role="img" aria-labelledby="cunseen-t cunseen-d">
+<title id="cunseen-t">On an invented tour the model never saw, before and after fine-tuning</title>
+<desc id="cunseen-d">Answers the questions it can answer: 9 of 40 before, 40 of 40 after. Right call, answer or say I do not know: 38% before, 98% after.</desc>
+<style>
+#cunseen{--ink:#1C1A17;--ink2:#4A4440;--grid:#D9CDB8;--go:.55;--axis:#D9CDB8;--acc:#B4472C;--pre:#E8A87C;--ctx:#D9CDB8;--srf:#FFFDF8;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme:dark){#cunseen{--ink:#F3EBDD;--ink2:#D9CDB8;--grid:#4A4440;--go:.8;--axis:#4A4440;--acc:#B4472C;--pre:#8F2D14;--ctx:#4A4440;--srf:#1C1A17}}
+#cunseen text{fill:var(--ink);font-size:14px}
+#cunseen .t2{fill:var(--ink2);font-size:13px}
+#cunseen .b{font-weight:700}
+#cunseen .lb{paint-order:stroke;stroke:var(--srf);stroke-width:4px;stroke-linejoin:round}
+#cunseen .gr{stroke:var(--grid);stroke-opacity:var(--go);stroke-width:1}
+#cunseen .ax{stroke:var(--axis);stroke-width:1}
+#cunseen .acc{fill:var(--acc)}
+#cunseen .ctx{fill:var(--ctx)}
+#cunseen .pre{fill:var(--pre)}
+#cunseen .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#cunseen .cn{stroke:var(--ctx);stroke-width:2;stroke-linecap:round}
+#cunseen .dot{stroke:var(--srf);stroke-width:2}
+#cunseen .ring{fill:none;stroke:var(--ink);stroke-width:1.5}
+#cunseen .lead{stroke:var(--ink2);stroke-width:1}
+</style><line class="ax" x1="12" y1="32" x2="12" y2="180"/><line class="gr" x1="168" y1="32" x2="168" y2="180"/><line class="gr" x1="324" y1="32" x2="324" y2="180"/><text class="lb" x="2" y="20">Answers the questions it can answer</text><line class="cn" x1="82.2" y1="50" x2="324" y2="50"/><g><title>Answers the questions it can answer, before: 9 of 40</title><circle class="pre dot" cx="82.2" cy="50" r="6"/></g><g><title>Answers the questions it can answer, after fine-tuning: 40 of 40</title><circle class="acc dot" cx="324" cy="50" r="6"/></g><text class="lb t2" x="82.2" y="76" text-anchor="middle">9 of 40</text><text class="lb b" x="324" y="76" text-anchor="middle">40 of 40</text><text class="lb" x="2" y="104">Right call: answer, or say “I don't know”</text><line class="cn" x1="130.6" y1="134" x2="317.8" y2="134"/><g><title>Right call: answer, or say “I don't know”, before: 38%</title><circle class="pre dot" cx="130.6" cy="134" r="6"/></g><g><title>Right call: answer, or say “I don't know”, after fine-tuning: 98%</title><circle class="acc dot" cx="317.8" cy="134" r="6"/></g><text class="lb t2" x="130.6" y="160" text-anchor="middle">38%</text><text class="lb b" x="317.8" y="160" text-anchor="middle">98%</text><text class="t2" x="12" y="198" text-anchor="start">0%</text><text class="t2" x="168" y="198" text-anchor="middle">50%</text><text class="t2" x="324" y="198" text-anchor="end">100%</text><circle class="pre dot" cx="10" cy="219.5" r="6"/><text x="22" y="224">Before</text><circle class="acc dot" cx="96" cy="219.5" r="6"/><text x="108" y="224">After fine-tuning</text>
+</svg>

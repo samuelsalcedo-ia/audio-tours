@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="s1" viewBox="0 0 300 620" role="img" aria-labelledby="s1-t s1-d">
+<title id="s1-t">Welcome screen with a sample route: the tour in one minute, its stops and length, and the button to download it</title>
+<desc id="s1-d">Redraw of the real welcome screen, translated from Spanish, with a sample route. A short video, the title, three facts (8 stops, about 2 hours, works offline), a short route of 5 stops, and a blue button: download the tour, 56 MB.</desc>
+<style>#s1{font-size:12px}#s1 text{font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#1C1A17}#s1 .d{font-family:Fraunces,Georgia,'Times New Roman',serif;font-weight:600;font-variation-settings:"SOFT" 100,"WONK" 0}#s1 .b{font-weight:700}#s1 .m{fill:#4A4440}#s1 .w{fill:#FFFFFF}#s1 .bl{fill:#0A4D8C}#s1 .u{text-decoration:underline}#s1 .c{text-anchor:middle}#s1 .ic{fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><clipPath id="s1-scr"><rect x="10" y="10" width="280" height="600" rx="32"/></clipPath><linearGradient id="s1-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6D3"/><stop offset="1" stop-color="#C7D9EC"/></linearGradient>
+<linearGradient id="s1-st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDDCBA"/><stop offset="1" stop-color="#CDB083"/></linearGradient>
+<linearGradient id="s1-side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DEC79E"/><stop offset="1" stop-color="#BFA072"/></linearGradient>
+<linearGradient id="s1-sh" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></linearGradient><clipPath id="s1-hero"><rect x="21" y="46" width="258" height="146" rx="12"/></clipPath></defs>
+<rect x="1" y="1" width="298" height="618" rx="40" fill="#1C1A17" stroke="#4A4440"/>
+<g clip-path="url(#s1-scr)">
+<rect x="10" y="10" width="280" height="600" fill="#FFFDF8"/>
+<g clip-path="url(#s1-hero)"><rect x="21" y="46" width="258" height="146" fill="url(#s1-sky)"/><rect x="21" y="95.6" width="258" height="96.4" fill="url(#s1-side)"/><rect x="21" y="92.7" width="258" height="3.7" fill="#C9AB7C"/><path d="M21 110.2H90.7M209.3 110.2H279" fill="none" stroke="#B8996A" stroke-opacity=".45"/><path d="M21 124.8H90.7M209.3 124.8H279" fill="none" stroke="#B8996A" stroke-opacity=".45"/><path d="M21 139.4H90.7M209.3 139.4H279" fill="none" stroke="#B8996A" stroke-opacity=".45"/><path d="M21 154H90.7M209.3 154H279" fill="none" stroke="#B8996A" stroke-opacity=".45"/><path d="M21 168.6H90.7M209.3 168.6H279" fill="none" stroke="#B8996A" stroke-opacity=".45"/><path d="M21 183.2H90.7M209.3 183.2H279" fill="none" stroke="#B8996A" stroke-opacity=".45"/><path d="M90.7 192V69.4H209.3V192Z" fill="url(#s1-st)"/><path d="M95.8 69.4Q150 50.4 204.2 69.4Z" fill="#E6D3AE"/><circle cx="150" cy="63.2" r="7.2" fill="#C9AB7C"/><rect x="86.8" y="69.4" width="126.4" height="1.8" fill="#BFA171"/><rect x="86.8" y="91.3" width="126.4" height="1.8" fill="#BFA171"/><rect x="86.8" y="114.6" width="126.4" height="1.8" fill="#BFA171"/><rect x="95.8" y="70.8" width="5.2" height="121.2" fill="#D3B88B"/><rect x="199" y="70.8" width="5.2" height="121.2" fill="#D3B88B"/><rect x="141" y="75.2" width="18.1" height="11.7" fill="#7B5B3B"/><rect x="113.9" y="98.6" width="72.2" height="10.2" fill="#E2CFA8" stroke="#BFA171" stroke-width=".8"/><path d="M124.2 192V145.3A25.8 25.8 0 0 1 175.8 145.3V192Z" fill="#3A3129"/><path d="M119 192V145.3A31 31 0 0 1 181 145.3V192" fill="none" stroke="#BFA171" stroke-width="1.5"/><ellipse cx="150" cy="128.5" rx="12.9" ry="5.1" fill="#D8C095" stroke="#B8996A" stroke-width=".8"/><rect x="21" y="46" width="258" height="146" fill="url(#s1-sh)"/></g>
+<circle cx="150" cy="112" r="25" fill="#FFFDF8" fill-opacity=".92"/>
+<path d="M143 100L162 112L143 124Z" fill="none" stroke="#0A4D8C" stroke-width="3" stroke-linejoin="round"/>
+<text class="w b" x="33" y="180" font-size="12.5">Let me explain in a minute · 1:11</text>
+<text class="d" x="21" y="230" font-size="21">Mdina, with a local guide</text>
+<text class="b" x="21" y="256" font-size="12.5">Shall we take a walk through the</text>
+<text class="b" x="21" y="273" font-size="12.5">oldest city in Malta?</text>
+<rect x="21" y="286" width="72.4" height="26" rx="13" fill="#F3EBDD" stroke="#D9CDB8"/><text class="b c" x="57.2" y="303.5">8 stops</text><rect x="98.4" y="286" width="115.6" height="26" rx="13" fill="#F3EBDD" stroke="#D9CDB8"/><text class="b c" x="156.2" y="303.5">About 2 hours</text><rect x="21" y="318" width="115.6" height="26" rx="13" fill="#F3EBDD" stroke="#D9CDB8"/><text class="b c" x="78.8" y="335.5">Works offline</text>
+<text class="m" x="21" y="368" font-size="11.5">Short route: 5 stops · About 1 h</text>
+<circle cx="25" cy="390" r="2.2" fill="#1C1A17"/><text x="34" y="394">Your photos never leave your phone</text>
+<circle cx="25" cy="412" r="2.2" fill="#1C1A17"/><text x="34" y="416">In Spanish, with a licensed local guide</text>
+<text class="bl u" x="21" y="446" font-size="11.5">Privacy</text><text class="m" x="70" y="446" font-size="11.5">·</text><text class="bl u" x="80" y="446" font-size="11.5">Terms</text>
+<path d="M10 466H290" stroke="#D9CDB8"/>
+<rect x="21" y="478" width="258" height="44" rx="11" fill="#0A4D8C"/>
+<text class="w b c" x="150" y="505" font-size="12.5">Download the tour · 56 MB</text>
+<text class="bl u c" x="150" y="550">Start without downloading</text>
+</g>
+<rect x="124" y="19" width="52" height="15" rx="7.5" fill="#1C1A17"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="cux" viewBox="0 0 360 336" role="img" aria-labelledby="cux-t cux-d">
+<title id="cux-t">Average scores from the simulated users, by round</title>
+<desc id="cux-d">Understand it, from 1 to 5: 3.75, 4.24 and 4.19. Easy to use, from 1 to 5: 3.81, 4.26 and 4.33. Would recommend it, from 0 to 10: 6.17, 7.0 and 7.33. Rounds: first design, second version and redesign.</desc>
+<style>
+#cux{--ink:#1C1A17;--ink2:#4A4440;--grid:#D9CDB8;--go:.55;--axis:#D9CDB8;--acc:#B4472C;--pre:#E8A87C;--ctx:#D9CDB8;--srf:#FFFDF8;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme:dark){#cux{--ink:#F3EBDD;--ink2:#D9CDB8;--grid:#4A4440;--go:.8;--axis:#4A4440;--acc:#B4472C;--pre:#8F2D14;--ctx:#4A4440;--srf:#1C1A17}}
+#cux text{fill:var(--ink);font-size:14px}
+#cux .t2{fill:var(--ink2);font-size:13px}
+#cux .b{font-weight:700}
+#cux .lb{paint-order:stroke;stroke:var(--srf);stroke-width:4px;stroke-linejoin:round}
+#cux .gr{stroke:var(--grid);stroke-opacity:var(--go);stroke-width:1}
+#cux .ax{stroke:var(--axis);stroke-width:1}
+#cux .acc{fill:var(--acc)}
+#cux .ctx{fill:var(--ctx)}
+#cux .pre{fill:var(--pre)}
+#cux .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#cux .cn{stroke:var(--ctx);stroke-width:2;stroke-linecap:round}
+#cux .dot{stroke:var(--srf);stroke-width:2}
+#cux .ring{fill:none;stroke:var(--ink);stroke-width:1.5}
+#cux .lead{stroke:var(--ink2);stroke-width:1}
+</style><text class="b" x="2" y="18">Understand it, from 1 to 5</text><line class="gr" x1="40" y1="48" x2="340" y2="48"/><line class="ax" x1="40" y1="98" x2="340" y2="98"/><text class="t2" x="34" y="52.5" text-anchor="end">4.5</text><text class="t2" x="34" y="102.5" text-anchor="end">3.5</text><polyline class="ln" points="70,85.5 190,61 310,63.5"/><g><title>Understand it, from 1 to 5, first design: 3.75</title><circle class="acc dot" cx="70" cy="85.5" r="4.5"/></g><text class="lb t2" x="70" y="75.5" text-anchor="middle">3.75</text><g><title>Understand it, from 1 to 5, second version: 4.24</title><circle class="acc dot" cx="190" cy="61" r="4.5"/></g><text class="lb t2" x="190" y="51" text-anchor="middle">4.24</text><g><title>Understand it, from 1 to 5, redesign: 4.19</title><circle class="acc dot" cx="310" cy="63.5" r="4.5"/></g><text class="lb b" x="310" y="53.5" text-anchor="middle">4.19</text><text class="b" x="2" y="124">Easy to use, from 1 to 5</text><line class="gr" x1="40" y1="154" x2="340" y2="154"/><line class="ax" x1="40" y1="204" x2="340" y2="204"/><text class="t2" x="34" y="158.5" text-anchor="end">4.5</text><text class="t2" x="34" y="208.5" text-anchor="end">3.5</text><polyline class="ln" points="70,188.5 190,166 310,162.5"/><g><title>Easy to use, from 1 to 5, first design: 3.81</title><circle class="acc dot" cx="70" cy="188.5" r="4.5"/></g><text class="lb t2" x="70" y="178.5" text-anchor="middle">3.81</text><g><title>Easy to use, from 1 to 5, second version: 4.26</title><circle class="acc dot" cx="190" cy="166" r="4.5"/></g><text class="lb t2" x="190" y="156" text-anchor="middle">4.26</text><g><title>Easy to use, from 1 to 5, redesign: 4.33</title><circle class="acc dot" cx="310" cy="162.5" r="4.5"/></g><text class="lb b" x="310" y="152.5" text-anchor="middle">4.33</text><text class="b" x="2" y="230">Would recommend it, from 0 to 10</text><line class="gr" x1="40" y1="260" x2="340" y2="260"/><line class="ax" x1="40" y1="310" x2="340" y2="310"/><text class="t2" x="34" y="264.5" text-anchor="end">8.0</text><text class="t2" x="34" y="314.5" text-anchor="end">5.5</text><polyline class="ln" points="70,296.6 190,280 310,273.4"/><g><title>Would recommend it, from 0 to 10, first design: 6.17</title><circle class="acc dot" cx="70" cy="296.6" r="4.5"/></g><text class="lb t2" x="70" y="286.6" text-anchor="middle">6.17</text><g><title>Would recommend it, from 0 to 10, second version: 7.0</title><circle class="acc dot" cx="190" cy="280" r="4.5"/></g><text class="lb t2" x="190" y="270" text-anchor="middle">7.0</text><g><title>Would recommend it, from 0 to 10, redesign: 7.33</title><circle class="acc dot" cx="310" cy="273.4" r="4.5"/></g><text class="lb b" x="310" y="263.4" text-anchor="middle">7.33</text><text class="t2" x="70" y="328" text-anchor="middle">First design</text><text class="t2" x="190" y="328" text-anchor="middle">Second version</text><text class="t2" x="310" y="328" text-anchor="middle">Redesign</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="cspd" viewBox="0 0 360 196" role="img" aria-labelledby="cspd-t cspd-d">
+<title id="cspd-t">Median time to answer, in seconds, on a laptop</title>
+<desc id="cspd-d">Answer bank: 0.3 seconds. Small model after fine-tuning: about 5 seconds. Larger model: about 10 seconds.</desc>
+<style>
+#cspd{--ink:#1C1A17;--ink2:#4A4440;--grid:#D9CDB8;--go:.55;--axis:#D9CDB8;--acc:#B4472C;--pre:#E8A87C;--ctx:#D9CDB8;--srf:#FFFDF8;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme:dark){#cspd{--ink:#F3EBDD;--ink2:#D9CDB8;--grid:#4A4440;--go:.8;--axis:#4A4440;--acc:#B4472C;--pre:#8F2D14;--ctx:#4A4440;--srf:#1C1A17}}
+#cspd text{fill:var(--ink);font-size:14px}
+#cspd .t2{fill:var(--ink2);font-size:13px}
+#cspd .b{font-weight:700}
+#cspd .lb{paint-order:stroke;stroke:var(--srf);stroke-width:4px;stroke-linejoin:round}
+#cspd .gr{stroke:var(--grid);stroke-opacity:var(--go);stroke-width:1}
+#cspd .ax{stroke:var(--axis);stroke-width:1}
+#cspd .acc{fill:var(--acc)}
+#cspd .ctx{fill:var(--ctx)}
+#cspd .pre{fill:var(--pre)}
+#cspd .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#cspd .cn{stroke:var(--ctx);stroke-width:2;stroke-linecap:round}
+#cspd .dot{stroke:var(--srf);stroke-width:2}
+#cspd .ring{fill:none;stroke:var(--ink);stroke-width:1.5}
+#cspd .lead{stroke:var(--ink2);stroke-width:1}
+</style><line class="ax" x1="1" y1="6" x2="1" y2="172"/><line class="gr" x1="100.7" y1="6" x2="100.7" y2="172"/><line class="gr" x1="200.3" y1="6" x2="200.3" y2="172"/><line class="gr" x1="300" y1="6" x2="300" y2="172"/><text class="lb" x="3" y="20">Answer bank</text><g><title>Answer bank: 0.3 s</title><path class="acc" d="M1 30H4.5A4 4 0 0 1 8.5 34V46A4 4 0 0 1 4.5 50H1Z"/></g><text class="b" x="16.5" y="45">0.3 s</text><text class="lb" x="3" y="78">Small model, fine-tuned</text><g><title>Small model, fine-tuned: median 4.8 to 5.7 s</title><path class="ctx" d="M1 88H127.8A4 4 0 0 1 131.8 92V104A4 4 0 0 1 127.8 108H1Z"/></g><text class="b" x="139.8" y="103">about 5 s</text><text class="lb" x="3" y="136">Larger model</text><g><title>Larger model: median 9 to 11 s</title><path class="ctx" d="M1 146H246.2A4 4 0 0 1 250.2 150V162A4 4 0 0 1 246.2 166H1Z"/></g><text class="b" x="258.2" y="161">about 10 s</text><text class="t2" x="1" y="190" text-anchor="start">0 s</text><text class="t2" x="100.7" y="190" text-anchor="middle">4 s</text><text class="t2" x="200.3" y="190" text-anchor="middle">8 s</text><text class="t2" x="300" y="190" text-anchor="end">12 s</text>
+</svg>

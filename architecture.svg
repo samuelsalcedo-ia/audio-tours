@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="arch" viewBox="0 0 400 612" role="img" aria-labelledby="arch-t arch-d">
+<title id="arch-t">How the pieces fit together</title>
+<desc id="arch-d">The guide records in a Telegram bot served by a FastAPI backend. The script and route are checked and published as new versions that never change. The tourist's PWA downloads a version once and then works offline. Photos and the memory video stay on the phone. The app sends anonymous usage events only with consent. Questions from the app go to a RAG assistant that answers only from the guide's script.</desc>
+<style>
+#arch{--bg:#FFFDF8;--box:#FFFDF8;--bxs:#D9CDB8;--ln:#4A4440;--fg:#1C1A17;--mut:#4A4440;--acc:#8F2D14;--pro:#4A4440;--grp:#D9CDB8;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme:dark){#arch{--bg:#1C1A17;--box:#1C1A17;--bxs:#4A4440;--ln:#D9CDB8;--fg:#F3EBDD;--mut:#D9CDB8;--acc:#E8A87C;--pro:#D9CDB8;--grp:#4A4440}}
+#arch .bg{fill:var(--bg);stroke:none}
+#arch .bx{fill:var(--box);stroke:var(--bxs);stroke-width:1.25}
+#arch .mn{fill:var(--box);stroke:var(--acc);stroke-width:1.75}
+#arch .pr{fill:none;stroke:var(--pro);stroke-width:1.25;stroke-dasharray:5 4}
+#arch .grp{fill:none;stroke:var(--grp);stroke-width:1.5;stroke-dasharray:1 5;stroke-linecap:round}
+#arch .h{fill:var(--fg);font-size:13.5px;font-weight:700}
+#arch .s{fill:var(--mut);font-size:10.5px}
+#arch .cap{fill:var(--mut);font-size:10px;font-weight:700;letter-spacing:.08em}
+#arch .lb{fill:var(--mut);font-size:10px}
+#arch .ar{fill:none;stroke:var(--ln);stroke-width:1.25}
+#arch .ad{fill:none;stroke:var(--ln);stroke-width:1.25;stroke-dasharray:4 4}
+#arch .tip{fill:var(--ln)}
+</style>
+<defs><marker id="arch-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="tip" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" x=".5" y=".5" width="399" height="611" rx="14"/>
+<text class="cap" x="100" y="22" text-anchor="middle">GUIDE</text>
+<text class="cap" x="300" y="22" text-anchor="middle">TOUR CONTENT</text>
+<rect class="bx" x="10" y="32" width="180" height="62" rx="10"/>
+<text class="h" x="100" y="58" text-anchor="middle">Guide</text>
+<text class="s" x="100" y="78" text-anchor="middle">records in a Telegram bot</text>
+<rect class="bx" x="210" y="32" width="180" height="62" rx="10"/>
+<text class="h" x="300" y="58" text-anchor="middle">Script and route</text>
+<text class="s" x="300" y="78" text-anchor="middle">plain data, not code</text>
+<rect class="grp" x="4" y="116" width="392" height="300" rx="14"/>
+<text class="cap" x="384" y="134" text-anchor="end">SERVER</text>
+<rect class="mn" x="18" y="142" width="364" height="54" rx="10"/>
+<text class="h" x="200" y="165" text-anchor="middle">FastAPI backend</text>
+<text class="s" x="200" y="184" text-anchor="middle">API · recording bot · scheduler · async Python</text>
+<rect class="bx" x="18" y="212" width="176" height="50" rx="10"/>
+<text class="h" x="106" y="234" text-anchor="middle">PostgreSQL</text>
+<text class="s" x="106" y="252" text-anchor="middle">recordings and usage data</text>
+<rect class="bx" x="206" y="212" width="176" height="50" rx="10"/>
+<text class="h" x="294" y="234" text-anchor="middle">Speech-to-text</text>
+<text class="s" x="294" y="252" text-anchor="middle">local model, in the background</text>
+<rect class="bx" x="18" y="278" width="364" height="54" rx="10"/>
+<text class="h" x="200" y="301" text-anchor="middle">Publisher</text>
+<text class="s" x="200" y="320" text-anchor="middle">checks content · mixes sound · writes a new version</text>
+<rect class="bx" x="18" y="348" width="176" height="54" rx="10"/>
+<text class="h" x="106" y="371" text-anchor="middle">Usage metrics</text>
+<text class="s" x="106" y="390" text-anchor="middle">nightly report · Grafana</text>
+<rect class="bx" x="206" y="348" width="176" height="54" rx="10"/>
+<text class="h" x="294" y="371" text-anchor="middle">RAG assistant</text>
+<text class="s" x="294" y="390" text-anchor="middle">answers from the script</text>
+<rect class="grp" x="4" y="440" width="392" height="166" rx="14"/>
+<text class="cap" x="384" y="458" text-anchor="end">TOURIST'S PHONE</text>
+<rect class="mn" x="18" y="466" width="364" height="62" rx="10"/>
+<text class="h" x="200" y="491" text-anchor="middle">PWA · works offline</text>
+<text class="s" x="200" y="512" text-anchor="middle">React · TypeScript · service worker · IndexedDB</text>
+<rect class="bx" x="18" y="540" width="364" height="54" rx="10"/>
+<text class="h" x="200" y="563" text-anchor="middle">Photos and memory video</text>
+<text class="s" x="200" y="582" text-anchor="middle">made and kept on the phone, never uploaded</text>
+<path class="ar" d="M100 94V142" marker-start="url(#arch-arr)" marker-end="url(#arch-arr)"/>
+<text class="lb" x="108" y="112">record, approve</text>
+<path class="ar" d="M300 94V104H390V305H382" marker-end="url(#arch-arr)"/>
+<path class="ar" d="M106 196V212" marker-end="url(#arch-arr)"/>
+<path class="ad" d="M294 196V212" marker-end="url(#arch-arr)"/>
+<path class="ar" d="M18 305H10V497H18" marker-end="url(#arch-arr)"/>
+<text class="lb" x="22" y="432">download once</text>
+<path class="ar" d="M106 466V402" marker-end="url(#arch-arr)"/>
+<text class="lb" x="114" y="432">anonymous events, with consent</text>
+<path class="ar" d="M382 375H390V497H382" marker-start="url(#arch-arr)" marker-end="url(#arch-arr)"/>
+<text class="lb" x="378" y="432" text-anchor="end">questions</text>
+</svg>

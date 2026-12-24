@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="cacc" viewBox="0 0 360 196" role="img" aria-labelledby="cacc-t cacc-d">
+<title id="cacc-t">Right answers out of 64 test questions</title>
+<desc id="cacc-d">Small model: 39 of 64. The same small model after fine-tuning: 53 of 64. A larger model: 57 of 64.</desc>
+<style>
+#cacc{--ink:#1C1A17;--ink2:#4A4440;--grid:#D9CDB8;--go:.55;--axis:#D9CDB8;--acc:#B4472C;--pre:#E8A87C;--ctx:#D9CDB8;--srf:#FFFDF8;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme:dark){#cacc{--ink:#F3EBDD;--ink2:#D9CDB8;--grid:#4A4440;--go:.8;--axis:#4A4440;--acc:#B4472C;--pre:#8F2D14;--ctx:#4A4440;--srf:#1C1A17}}
+#cacc text{fill:var(--ink);font-size:14px}
+#cacc .t2{fill:var(--ink2);font-size:13px}
+#cacc .b{font-weight:700}
+#cacc .lb{paint-order:stroke;stroke:var(--srf);stroke-width:4px;stroke-linejoin:round}
+#cacc .gr{stroke:var(--grid);stroke-opacity:var(--go);stroke-width:1}
+#cacc .ax{stroke:var(--axis);stroke-width:1}
+#cacc .acc{fill:var(--acc)}
+#cacc .ctx{fill:var(--ctx)}
+#cacc .pre{fill:var(--pre)}
+#cacc .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#cacc .cn{stroke:var(--ctx);stroke-width:2;stroke-linecap:round}
+#cacc .dot{stroke:var(--srf);stroke-width:2}
+#cacc .ring{fill:none;stroke:var(--ink);stroke-width:1.5}
+#cacc .lead{stroke:var(--ink2);stroke-width:1}
+</style><line class="ax" x1="1" y1="6" x2="1" y2="172"/><line class="gr" x1="75.8" y1="6" x2="75.8" y2="172"/><line class="gr" x1="150.5" y1="6" x2="150.5" y2="172"/><line class="gr" x1="225.3" y1="6" x2="225.3" y2="172"/><line class="gr" x1="300" y1="6" x2="300" y2="172"/><text class="lb" x="3" y="20">Small model</text><g><title>Small model: 39 of 64</title><path class="ctx" d="M1 30H179.2A4 4 0 0 1 183.2 34V46A4 4 0 0 1 179.2 50H1Z"/></g><text class="b" x="191.2" y="45">39</text><text class="lb" x="3" y="78">Small model, fine-tuned</text><g><title>Small model, fine-tuned: 53 of 64</title><path class="acc" d="M1 88H244.6A4 4 0 0 1 248.6 92V104A4 4 0 0 1 244.6 108H1Z"/></g><text class="b" x="256.6" y="103">53</text><text class="lb" x="3" y="136">Larger model</text><g><title>Larger model: 57 of 64</title><path class="ctx" d="M1 146H263.3A4 4 0 0 1 267.3 150V162A4 4 0 0 1 263.3 166H1Z"/></g><text class="b" x="275.3" y="161">57</text><text class="t2" x="1" y="190" text-anchor="start">0</text><text class="t2" x="75.8" y="190" text-anchor="middle">16</text><text class="t2" x="150.5" y="190" text-anchor="middle">32</text><text class="t2" x="225.3" y="190" text-anchor="middle">48</text><text class="t2" x="300" y="190" text-anchor="end">64</text>
+</svg>

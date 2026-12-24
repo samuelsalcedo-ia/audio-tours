@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="closs" viewBox="0 0 360 234" role="img" aria-labelledby="closs-t closs-d">
+<title id="closs-t">Error on examples the model did not train on (validation loss)</title>
+<desc id="closs-d">Validation loss by epoch: 0.442 at 0.5, 0.405 at 1, 0.435 at 1.5, 0.471 at 2, 0.553 at 2.5 and 0.555 at 3. The lowest point, at epoch 1, was kept.</desc>
+<style>
+#closs{--ink:#1C1A17;--ink2:#4A4440;--grid:#D9CDB8;--go:.55;--axis:#D9CDB8;--acc:#B4472C;--pre:#E8A87C;--ctx:#D9CDB8;--srf:#FFFDF8;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme:dark){#closs{--ink:#F3EBDD;--ink2:#D9CDB8;--grid:#4A4440;--go:.8;--axis:#4A4440;--acc:#B4472C;--pre:#8F2D14;--ctx:#4A4440;--srf:#1C1A17}}
+#closs text{fill:var(--ink);font-size:14px}
+#closs .t2{fill:var(--ink2);font-size:13px}
+#closs .b{font-weight:700}
+#closs .lb{paint-order:stroke;stroke:var(--srf);stroke-width:4px;stroke-linejoin:round}
+#closs .gr{stroke:var(--grid);stroke-opacity:var(--go);stroke-width:1}
+#closs .ax{stroke:var(--axis);stroke-width:1}
+#closs .acc{fill:var(--acc)}
+#closs .ctx{fill:var(--ctx)}
+#closs .pre{fill:var(--pre)}
+#closs .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#closs .cn{stroke:var(--ctx);stroke-width:2;stroke-linecap:round}
+#closs .dot{stroke:var(--srf);stroke-width:2}
+#closs .ring{fill:none;stroke:var(--ink);stroke-width:1.5}
+#closs .lead{stroke:var(--ink2);stroke-width:1}
+</style><line class="gr" x1="44" y1="163" x2="340" y2="163"/><text class="t2" x="36" y="167.5" text-anchor="end">0.40</text><line class="gr" x1="44" y1="125.5" x2="340" y2="125.5"/><text class="t2" x="36" y="130" text-anchor="end">0.45</text><line class="gr" x1="44" y1="88" x2="340" y2="88"/><text class="t2" x="36" y="92.5" text-anchor="end">0.50</text><line class="gr" x1="44" y1="50.5" x2="340" y2="50.5"/><text class="t2" x="36" y="55" text-anchor="end">0.55</text><line class="ax" x1="44" y1="178" x2="340" y2="178"/><line class="lead" x1="103.2" y1="147.2" x2="103.2" y2="104"/><text class="lb b" x="103.2" y="97" text-anchor="middle">Best point, kept</text><text class="lb t2" x="254" y="42" text-anchor="end">then it starts to memorize →</text><polyline class="ln" points="44,131.5 103.2,159.2 162.4,136.8 221.6,109.8 280.8,48.2 340,46.7"/><g><title>Epoch 0.5: validation loss 0.442</title><circle class="acc dot" cx="44" cy="131.5" r="4.5"/></g><g><title>Epoch 1: validation loss 0.405</title><circle class="acc dot" cx="103.2" cy="159.2" r="4.5"/></g><g><title>Epoch 1.5: validation loss 0.435</title><circle class="acc dot" cx="162.4" cy="136.8" r="4.5"/></g><g><title>Epoch 2: validation loss 0.471</title><circle class="acc dot" cx="221.6" cy="109.8" r="4.5"/></g><g><title>Epoch 2.5: validation loss 0.553</title><circle class="acc dot" cx="280.8" cy="48.2" r="4.5"/></g><g><title>Epoch 3: validation loss 0.555</title><circle class="acc dot" cx="340" cy="46.7" r="4.5"/></g><circle class="ring" cx="103.2" cy="159.2" r="10"/><text class="t2" x="44" y="198" text-anchor="middle">0.5</text><text class="t2" x="103.2" y="198" text-anchor="middle">1</text><text class="t2" x="162.4" y="198" text-anchor="middle">1.5</text><text class="t2" x="221.6" y="198" text-anchor="middle">2</text><text class="t2" x="280.8" y="198" text-anchor="middle">2.5</text><text class="t2" x="340" y="198" text-anchor="middle">3</text><text class="t2" x="192" y="222" text-anchor="middle">training epochs</text>
+</svg>
